@@ -2,6 +2,8 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
+中文 | **[English](README.en.md)**
+
 左侧栏新增一个「蛋白质工作台」入口：打开一块独立面板，在 DeepSeek Harness 里直接观察蛋白质的三维结构。
 
 仓库：https://github.com/Constantine-mty/dsh-protein-workbench
