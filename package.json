@@ -1,0 +1,47 @@
+{
+  "name": "dsh-protein-workbench",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Protein structure workbench for DeepSeek Harness: a left-rail panel that draws six bundled RCSB PDB entries (including the 7-chain F1-ATPase) in 3D, with chain isolation, interfaces and distance measurement.",
+  "license": "MIT",
+  "author": "Ma Tianyu",
+  "homepage": "https://github.com/Constantine-mty/dsh-protein-workbench",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Constantine-mty/dsh-protein-workbench.git"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "protein",
+    "pdb",
+    "structure-viewer",
+    "webgl",
+    "bioinformatics"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": { "platform": "web", "immediately": true }
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node test/core.test.mjs && node test/render.test.mjs && node test/artifact.test.mjs"
+  }
+}

@@ -1,0 +1,4 @@
+# dsh-protein-workbench: one left-rail entry that opens the protein workbench panel.
+- insert:
+    - id: protein-workbench
+      name: dsh-protein-workbench

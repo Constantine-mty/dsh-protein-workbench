@@ -1,0 +1,62 @@
+{
+  "1CRN": {
+    "name": {
+      "zh": "克雷宾（植物种子蛋白）",
+      "en": "Crambin"
+    },
+    "note": {
+      "zh": "46 个残基的小蛋白，1.50 Å，常用来校准可视化。",
+      "en": "A 46-residue plant protein at 1.50 Å, a common reference for viewers."
+    }
+  },
+  "1UBQ": {
+    "name": {
+      "zh": "泛素",
+      "en": "Ubiquitin"
+    },
+    "note": {
+      "zh": "76 个残基的 β-grasp 折叠，蛋白降解标签的经典结构。",
+      "en": "A 76-residue β-grasp fold; the classic degradation tag."
+    }
+  },
+  "4HHB": {
+    "name": {
+      "zh": "人脱氧血红蛋白",
+      "en": "Human deoxyhaemoglobin"
+    },
+    "note": {
+      "zh": "α₂β₂ 四聚体，含四个血红素，1.74 Å。",
+      "en": "An α₂β₂ tetramer with four haem groups at 1.74 Å."
+    }
+  },
+  "6LU7": {
+    "name": {
+      "zh": "SARS-CoV-2 主蛋白酶与 N3",
+      "en": "SARS-CoV-2 main protease with N3"
+    },
+    "note": {
+      "zh": "306 个残基的蛋白酶与共价抑制剂 N3，2.16 Å。",
+      "en": "The 306-residue protease with the covalent inhibitor N3 at 2.16 Å."
+    }
+  },
+  "1YCR": {
+    "name": {
+      "zh": "MDM2 与 p53 肽复合物",
+      "en": "MDM2–p53 peptide complex"
+    },
+    "note": {
+      "zh": "MDM2 与 p53 转录激活域的经典蛋白–蛋白互作，2.60 Å，A、B 两条链。",
+      "en": "MDM2 bound to the p53 transactivation domain, 2.60 Å, chains A and B."
+    }
+  },
+  "1BMF": {
+    "name": {
+      "zh": "牛线粒体 F1-ATPase（α₃β₃γ）",
+      "en": "Bovine mitochondrial F1-ATPase"
+    },
+    "note": {
+      "zh": "7 条链的分子马达：3 个 α、3 个 β 与 γ 亚基围成环状，2.85 Å；适合看多链界面与链间接触。",
+      "en": "A 7-chain rotary motor: three α and three β subunits around a γ shaft, 2.85 Å; good for multi-chain interfaces."
+    }
+  }
+}
