@@ -5,7 +5,7 @@
 A **protein structure workbench** panel for DeepSeek Harness: one left-rail entry opens a standalone panel
 that renders protein structures in 3D, with chain interfaces, residue search and distance measurement.
 
-中文 | **[English](README.en.md)** · Repo: https://github.com/Constantine-mty/dsh-protein-workbench
+[中文](README.md) | **English** · Repo: https://github.com/Constantine-mty/dsh-protein-workbench
 
 > One left-rail entry opens a panel with six bundled RCSB PDB entries, a WebGL renderer with
 > figure-quality ribbons, sticks and spheres, residue picking, chain interfaces and an information
